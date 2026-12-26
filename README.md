@@ -16,6 +16,7 @@
 
 | Qualification  | College Name                            | Grade     |
 |-----------------|------------------------------------------|-----------|
+| MCOM-Accounting and Finance            | (KARNATKA STATE OPEN UNIVERSITY)-MYSORE ,KARNATAKA| 7.0 CGPA   |
 | Bcom            | Government First Grade College Malleshwaram 18th Cross (BENGALURU CITY UNIVERSITY)| 8.0 CGPA  |
 | Class 12th      | Om Sai Pre-University College            | 99.9%    |
 | class 10th            | St Meera's Public School                | 97.60%   |
